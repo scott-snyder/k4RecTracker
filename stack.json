@@ -1,11 +1,11 @@
 {
   "version": 5,
-  "prev": "9ba7261aff3392dc5d6ec177fc93eb4c95469f23",
-  "head": "a80d77edbe02eaf31c07b9d8eff979f0ce72ff9f",
-  "applied": [
+  "prev": "005a8ce5fbc3e6ee236f3484f1307d26107d30de",
+  "head": "874678a280ca8f2dd371dc104bc6df8614ce253d",
+  "applied": [],
+  "unapplied": [
     "testdir"
   ],
-  "unapplied": [],
   "hidden": [],
   "patches": {
     "testdir": {
